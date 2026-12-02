@@ -1,5 +1,5 @@
 // On install - the application shell cached
-const cacheName = 'mfg-calendar-v4';
+const cacheName = 'mfg-calendar-v5';
 const appAssets = [
   'index.html',
   'css/home.css',
